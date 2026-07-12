@@ -88,6 +88,7 @@ tests/
 - **Reuse existing code** — extend functions and modules rather than duplicating
 - **Avoid over-engineering** — no premature abstractions or unnecessary error handling
 - **Review AI output** — always read and understand generated code before committing
+- **Verify before committing** — run the application, execute relevant tests, and confirm linter output passes; code that looks correct can still fail at runtime
 
 ### Prompting Tips
 
