@@ -38,33 +38,56 @@ flyrank-capstone/
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) v18 or later
-- [Git](https://git-scm.com/)
-- [Cursor](https://cursor.com/) (recommended for AI-assisted development)
+| Tool | Version | Install |
+|---|---|---|
+| **Node.js** | v18 or later | [nodejs.org](https://nodejs.org/) |
+| **npm** | v9 or later | Included with Node.js |
+| **Git** | Latest stable | [git-scm.com](https://git-scm.com/) |
 
-### Setup
+Verify your environment before continuing:
 
 ```bash
-# Clone the repository
-git clone https://github.com/<your-username>/flyrank-capstone.git
+node --version   # v18.0.0 or higher
+npm --version
+git --version
+```
+
+[Cursor](https://cursor.com/) is recommended for AI-assisted development but is not required to run the project.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yashas-588/flyrank-capstone.git
 cd flyrank-capstone
+```
 
-# Install dependencies
+### 2. Install Dependencies
+
+```bash
 npm install
+```
 
-# Run the application
+This project has no third-party dependencies in Week 1. The install step validates your Node.js environment and prepares the project for future packages.
+
+### 3. Run the Application
+
+```bash
 npm start
 ```
 
-### Development
+Expected output:
 
-```bash
-# Run in development mode
-npm run dev
-
-# Run tests
-npm test
 ```
+FlyRank Capstone — Week 1
+```
+
+### Development Commands
+
+| Command | Description |
+|---|---|
+| `npm start` | Run the application |
+| `npm run dev` | Run with file watching (Node.js v18+) |
+| `npm test` | Run the test suite |
 
 ## Future Improvements
 
