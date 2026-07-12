@@ -1,0 +1,13 @@
+{
+  "name": "flyrank-capstone",
+  "version": "1.0.0",
+  "description": "FlyRank AI Internship Week 1 Capstone",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
